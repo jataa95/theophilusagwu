@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { artist } from "@/lib/content";
 import "./globals.css";
+import OjdznCredit from "../components/OjdznCredit";
 
 const display = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <OjdznCredit from="theophilusagwu" />
       </body>
     </html>
   );
